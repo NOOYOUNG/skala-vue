@@ -1,3 +1,7 @@
+<img width="759" height="394" alt="스크린샷 2026-07-31 오후 6 24 10" src="https://github.com/user-attachments/assets/45258b19-4623-4687-b2e8-22bd21eba5c8" />
+
+# Let's start the weather game !
+
 # skala-vue
 
 This template should help get you started developing with Vue 3 in Vite.
