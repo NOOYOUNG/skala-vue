@@ -1,5 +1,6 @@
 <script setup>
-import WeatherMockup from './components/component/WeatherMockup.vue'
+// import WeatherMockup from './components/mockup/WeatherMockup.vue'
+import WeatherParent from './components/component/WeatherParent.vue'
 </script>
 
 <template>
@@ -23,7 +24,8 @@ import WeatherMockup from './components/component/WeatherMockup.vue'
       WEATHER MONSTER
     </h1>
     <hr />
-    <WeatherMockup />
+    <!-- <WeatherMockup /> -->
+    <WeatherParent />
   </div>
 </template>
 

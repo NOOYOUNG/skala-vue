@@ -2,9 +2,9 @@
 import { ref, computed, watch, watchEffect } from 'vue'
 
 const weatherList = ref([
-  { id: 'city_01', name: 'Seoul', temp: 28, status: 'Sunny' },
-  { id: 'city_02', name: 'Suwon', temp: 24, status: 'Raining' },
-  { id: 'city_03', name: 'Busan', temp: 26, status: 'Cloudy' },
+  { id: 'city_01', name: 'Seoul', temp: 28, humidity: 60, status: 'Sunny' },
+  { id: 'city_02', name: 'Suwon', temp: 24, humidity: 70, status: 'Raining' },
+  { id: 'city_03', name: 'Busan', temp: 26, humidity: 65, status: 'Cloudy' },
 ])
 
 const searchQuery = ref('')
