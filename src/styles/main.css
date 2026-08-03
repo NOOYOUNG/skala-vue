@@ -401,3 +401,89 @@ button {
     animation: none;
   }
 }
+
+.fa-spinner {
+  animation: spin 2s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* .weather-effect {
+  position: fixed;
+
+  top: 40%;
+  left: 50%;
+
+  font-size: 80px;
+
+  color: #ffd45f;
+
+  transform: translate(-50%, -50%);
+
+  animation: weather-pop 2s ease-out forwards;
+
+  z-index: 2000;
+}
+
+@keyframes weather-pop {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 100px) scale(0.3);
+  }
+
+  30% {
+    opacity: 1;
+    transform: translate(-50%, -80px) scale(1.3);
+  }
+
+  60% {
+    transform: translate(-50%, -120px) scale(1);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -250px) scale(0.5);
+  }
+} */
+
+.weather-effect {
+  position: fixed;
+
+  font-size: 70px;
+
+  transform: translate(-50%, -50%);
+
+  z-index: 9999;
+
+  animation: fly-weather 1.2s ease-out forwards;
+
+  color: #ffd45f;
+
+  filter: drop-shadow(4px 4px 0 #25345e);
+}
+
+@keyframes fly-weather {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.2);
+  }
+
+  20% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.2);
+  }
+
+  100% {
+    opacity: 0;
+
+    /* animation to upper right dimension*/
+    transform: translate(120px, -180px) scale(0.6);
+  }
+}
