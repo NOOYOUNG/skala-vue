@@ -11,7 +11,11 @@ defineEmits(['select-card', 'click-detail'])
 
 <template>
   <div class="weather-card" @click="$emit('select-card', city)">
-    <h4>{{ city.name }} -> {{ city.status }}</h4>
+    <h4>
+      {{ city.name }}
+      <i class="fa-solid fa-arrow-right"></i>
+      {{ city.status }}
+    </h4>
     <p>Temperature: {{ city.temp }}°C</p>
     <p>Humidity: {{ city.humidity }}%</p>
 

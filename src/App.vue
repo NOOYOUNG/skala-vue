@@ -4,6 +4,15 @@ import WeatherParent from './components/component/WeatherParent.vue'
 </script>
 
 <template>
+  <div class="hp-display">
+    <span class="hp-label">HP</span>
+    <i class="fa-solid fa-heart hp-heart"></i>
+    <i class="fa-solid fa-heart hp-heart"></i>
+    <i class="fa-solid fa-heart hp-heart"></i>
+    <i class="fa-solid fa-heart hp-heart"></i>
+    <i class="fa-solid fa-heart hp-heart"></i>
+  </div>
+
   <div class="pixel-monster slime-monster" aria-hidden="true">
     <span class="monster-eye eye-left"></span>
     <span class="monster-eye eye-right"></span>
