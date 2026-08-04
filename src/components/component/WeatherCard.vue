@@ -1,4 +1,8 @@
 <script setup>
+import { useConfigStore } from '@/stores/configStore'
+
+const configStore = useConfigStore()
+
 defineProps({
   city: {
     type: Object,
@@ -16,9 +20,14 @@ defineEmits(['select-card', 'click-detail'])
       <i class="fa-solid fa-arrow-right"></i>
       {{ city.status }}
     </h4>
-    <p>Temperature: {{ city.temp }}°C</p>
+    <p>
+      Temperature:
+      {{ configStore.convertTemperature(city.temp) }}
+      {{ configStore.unitLabel }}
+    </p>
     <p>Humidity: {{ city.humidity }}%</p>
 
+    <!-- if 25°C or higher, show "Heat Fire" badge, else show "Cool Age" badge -->
     <span v-if="city.temp >= 25" class="badge hot">
       <i class="fa-solid fa-fire"></i>
       Heat Fire
@@ -32,7 +41,7 @@ defineEmits(['select-card', 'click-detail'])
     </span>
 
     <button class="btn-detail" @click.stop="$emit('click-detail', city.name, city.status, $event)">
-      Sp. ATK
+      DETAIL
     </button>
   </div>
 </template>

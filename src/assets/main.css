@@ -42,7 +42,7 @@ button {
 
 .hp-display {
   position: fixed;
-  top: 30px;
+  top: 40px;
   left: 40px;
   z-index: 20;
   display: flex;
@@ -56,7 +56,7 @@ button {
   color: #ff5d8f;
   -webkit-text-stroke: 2px #25345e;
   text-shadow: 2px 2px #25345e;
-  animation: heart-beat 1.6s steps(2, jump-none) infinite;
+  animation: heart-beat 1s steps(2, jump-none) infinite;
 }
 
 .hp-label {
@@ -239,6 +239,96 @@ button {
   }
 }
 
+.pixel-star {
+  position: fixed;
+  z-index: 0;
+  color: #ffd45f;
+  font-size: 32px;
+  font-family: 'Courier New', monospace;
+  text-shadow:
+    3px 3px 0 #25345e,
+    -3px 3px 0 #25345e,
+    3px -3px 0 #25345e,
+    -3px -3px 0 #25345e;
+
+  image-rendering: pixelated;
+  pointer-events: none;
+}
+
+.star-1 {
+  top: 20%;
+  left: 10%;
+  animation: star-move-1 8s steps(8, jump-none) infinite;
+}
+
+.star-2 {
+  top: 55%;
+  right: 12%;
+  font-size: 24px;
+  animation: star-move-2 10s steps(10, jump-none) infinite;
+}
+
+.star-3 {
+  top: 75%;
+  left: 20%;
+  font-size: 20px;
+  animation: star-move-3 12s steps(12, jump-none) infinite;
+}
+
+@keyframes star-move-1 {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+
+  25% {
+    transform: translate(120px, -80px) rotate(90deg);
+  }
+
+  50% {
+    transform: translate(220px, 40px) rotate(180deg);
+  }
+
+  75% {
+    transform: translate(80px, 120px) rotate(270deg);
+  }
+
+  100% {
+    transform: translate(0, 0) rotate(360deg);
+  }
+}
+
+@keyframes star-move-2 {
+  0% {
+    transform: translate(0, 0);
+  }
+
+  30% {
+    transform: translate(-150px, 60px);
+  }
+
+  60% {
+    transform: translate(-50px, -120px);
+  }
+
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+@keyframes star-move-3 {
+  0% {
+    transform: translate(0, 0);
+  }
+
+  50% {
+    transform: translate(180px, -100px);
+  }
+
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
 .app-container {
   position: relative;
   z-index: 1;
@@ -306,4 +396,44 @@ button {
   to {
     transform: rotate(360deg);
   }
+}
+
+.btn-home {
+  padding: 7px 12px;
+  border: 3px solid #25345e;
+  border-radius: 0;
+  color: #25345e;
+  background: #ffd45f;
+  box-shadow: 3px 3px 0 #25345e;
+  margin-top: 30px;
+  font-weight: 700;
+}
+
+.btn-home:hover {
+  background: #ffe591;
+}
+
+.btn-home:active {
+  transform: translate(3px, 3px);
+  box-shadow: none;
+}
+
+.btn-back {
+  padding: 7px 12px;
+  border: 3px solid #25345e;
+  border-radius: 0;
+  color: #25345e;
+  background: #ffd45f;
+  box-shadow: 3px 3px 0 #25345e;
+  margin-top: 30px;
+  font-weight: 700;
+}
+
+.btn-back:hover {
+  background: #ffe591;
+}
+
+.btn-back:active {
+  transform: translate(3px, 3px);
+  box-shadow: none;
 }

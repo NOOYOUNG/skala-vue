@@ -6,7 +6,7 @@ defineProps({
   },
 })
 
-defineEmits(['update-query'])
+defineEmits(['update-query', 'search'])
 </script>
 
 <template>
@@ -14,6 +14,7 @@ defineEmits(['update-query'])
     type="text"
     :value="searchQuery"
     @input="$emit('update-query', $event.target.value)"
+    @keyup.enter="$emit('search')"
     placeholder="Enter City Name"
   />
 
