@@ -16,12 +16,15 @@ const router = useRouter()
 // ])
 const weatherList = ref([
   { id: 'city_01', name: 'Seoul' },
-  { id: 'city_03', name: 'Busan' },
-  { id: 'city_02', name: 'Daegu' },
-  { id: 'city_04', name: 'Incheon' },
-  { id: 'city_05', name: 'Gwangju' },
-  { id: 'city_06', name: 'Daejeon' },
-  { id: 'city_07', name: 'Ulsan' },
+  { id: 'city_02', name: 'Tokyo' },
+  { id: 'city_03', name: 'Shanghai' },
+  { id: 'city_04', name: 'New York' },
+  { id: 'city_05', name: 'Los Angeles' },
+  { id: 'city_06', name: 'London' },
+  { id: 'city_07', name: 'Paris' },
+  { id: 'city_08', name: 'Berlin' },
+  { id: 'city_09', name: 'Moscow' },
+  { id: 'city_10', name: 'Sydney' },
 ])
 
 const getchWeather = async () => {

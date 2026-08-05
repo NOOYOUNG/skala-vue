@@ -33,6 +33,7 @@ const route = useRoute()
 // ]
 
 const city = ref(null)
+const isLoading = ref(true)
 const cityNameText = ref('')
 const isTyping = ref(false)
 
@@ -72,6 +73,8 @@ onMounted(async () => {
     }, 500)
   } catch (error) {
     console.error('Error fetching weather data:', error)
+  } finally {
+    isLoading.value = false
   }
   // const cityId = route.params.cityId
   // city.value = weatherList.find((item) => item.id === cityId)
@@ -85,7 +88,11 @@ onMounted(async () => {
 </script>
 
 <template>
-  <div v-if="city">
+  <div v-if="isLoading" class="detail-wrapper">
+    <p>Loading data...</p>
+  </div>
+
+  <div v-else-if="city">
     <div class="detail-wrapper">
       <div class="detail-card">
         <h2>WEATHER INFORMATION</h2>
@@ -98,7 +105,7 @@ onMounted(async () => {
         <div v-if="!isTyping && cityNameText" class="weather-info">
           <p>
             <i class="fa-solid fa-thermometer-half"></i> Temperature :
-            {{ configStore.convertTemperature(city.temp) }}
+            {{ configStore.convertTemperature(city.temp.toFixed(1)) }}
             {{ configStore.unitLabel }}
           </p>
           <p><i class="fa-solid fa-tint"></i> Humidity : {{ city.humidity }}%</p>
