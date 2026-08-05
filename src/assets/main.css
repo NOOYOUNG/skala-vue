@@ -1,5 +1,5 @@
 :root {
-  font-family: 'Courier New', 'Apple SD Gothic Neo', monospace;
+  font-family: 'Courier New', Courier, monospace !important;
   color: #24345c;
   background: #75c8f8;
   font-synthesis: none;
@@ -8,6 +8,17 @@
 
 * {
   box-sizing: border-box;
+}
+
+body,
+button,
+input,
+textarea,
+select,
+a,
+span,
+div {
+  font-family: 'Courier New', Courier, monospace !important;
 }
 
 body {
