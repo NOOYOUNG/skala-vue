@@ -1,0 +1,1 @@
+import{a as e,c as t,d as n,o as r,p as i}from"./index-DUKcK6Eb.js";var a={class:`notfound-wrapper`},o={__name:`NotFoundView`,setup(o){let s=e();return(e,o)=>(n(),t(`div`,a,[o[1]||=r(`h1`,null,`404`,-1),o[2]||=r(`h2`,null,`Page Not Found`,-1),o[3]||=r(`p`,null,`존재하지 않는 페이지입니다.`,-1),r(`button`,{class:`btn-home`,onClick:o[0]||=e=>i(s).push(`/`)},`Main`)]))}};export{o as default};
